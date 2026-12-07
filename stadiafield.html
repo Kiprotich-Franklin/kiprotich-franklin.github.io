@@ -4,6 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Download Stadia Field Survey Suite</title>
+
+    <!-- Google Analytics 4 (GA4) - Replace G-XXXXXXXXXX with your actual Measurement ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-T2CQTP7L"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'GTM-T2CQTP7L');
+    </script>
+
     <style>
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f6f9; color: #132B53; margin: 0; padding: 0; }
         .header { background: #132B53; color: white; padding: 40px 20px; text-align: center; }
@@ -29,7 +40,10 @@
         <p>Choose your preferred installation method below:</p>
 
         <div class="btn-group">
-            <a href="https://raw.githubusercontent.com/Kiprotich-Franklin/Stadia_Field/main/Stadia_Field_v1.0.0.9.apk" download="Stadia_Field_v1.0.0.9.apk" class="btn btn-primary">
+            <a href="https://raw.githubusercontent.com/Kiprotich-Franklin/Stadia_Field/main/Stadia_Field_v1.0.0.9.apk"
+               onclick="gtag('event', 'apk_download', { 'file_name': 'Stadia_Field_v1.0.0.9.apk', 'version': '1.0.0.9' });"
+               download="Stadia_Field_v1.0.0.9.apk"
+               class="btn btn-primary">
                 Get Stadia Field Survey Suite (v1.0.0.9)
             </a>
             <a href="#" class="btn btn-secondary">
@@ -43,7 +57,7 @@
         <div class="guide">
             <h3>📱 How to Install Direct APK:</h3>
             <ol>
-                <li>Tap <strong>Direct APK Download</strong> above.</li>
+                <li>Tap <strong>Get Stadia Field Survey Suite</strong> above.</li>
                 <li>When the download completes, tap the file in your notification bar or Downloads folder.</li>
                 <li>If prompted by Android, tap <em>Settings</em> and toggle on <strong>"Allow from this source"</strong>.</li>
                 <li>Tap <strong>Install</strong> and open Stadia!</li>
