@@ -16,7 +16,6 @@
         .footer { text-align: center; margin: 30px 0 20px; font-size: 14px; color: #555; }
         a { color: #1565C0; text-decoration: none; }
         a:hover { text-decoration: underline; }
-        .eula-live-badge { display: inline-block; background: #E8F5E9; color: #2E7D32; font-size: 11px; font-weight: bold; padding: 2px 8px; border-radius: 4px; margin-left: 8px; }
     </style>
     <link rel="icon" type="image/png" href="/assets/webfonts/stadia_favicon.png"/>
     <!-- Lightweight Markdown Parser for Live GitHub EULA Sync -->
@@ -70,10 +69,7 @@
 
         <hr style="border: 0; border-top: 1px solid #ddd; margin: 30px 0;">
 
-        <h2>
-            📜 END USER LICENSE AGREEMENT (EULA)
-            <span class="eula-live-badge" id="eula-sync-status">Synced with GitHub repository</span>
-        </h2>
+        <h2>📜 END USER LICENSE AGREEMENT (EULA)</h2>
 
         <!-- Dynamic Live EULA Container (Fetches directly from Kiprotich-Franklin/stadia-config/EULA.md) -->
         <div id="eula-content">
@@ -126,7 +122,6 @@
                 .then(markdownText => {
                     if (markdownText && typeof marked !== "undefined") {
                         document.getElementById("eula-content").innerHTML = marked.parse(markdownText);
-                        document.getElementById("eula-sync-status").innerText = "LIVE (Synced with GitHub stadia-config/EULA.md)";
                     }
                 })
                 .catch(err => {
